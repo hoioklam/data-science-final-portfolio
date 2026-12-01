@@ -60,7 +60,7 @@ The results describe Macao's observed history from 2017 to 2025 and do not ident
 
 ### Acknowledgment
 
-Data: Statistics and Census Service (DSEC), Macao SAR, used under the Macao SAR Government terms of use. AI tools (OpenAI Codex, Claude) assisted with code, charts and editing; the team verified all calculations and interpretations.
+Data: Statistics and Census Service (DSEC), Macao SAR, used under the Macao SAR Government terms of use. 
 
 ### Project Repository
 
@@ -69,3 +69,15 @@ Data: Statistics and Census Service (DSEC), Macao SAR, used under the Macao SAR 
 ### Status
 
 Completed: the analysis, 24 result tables, 13 figures and the README are finished. The final team package is submitted for CISC7204 in December 2026.
+
+### Peer Feedback
+Add more information regarding your semester project in README.md
+
+
+### Reflection
+My portfolio demonstrates my ability to document a team data science project and communicate evidence-based findings. As liaison and reporter for Team 05, I helped match each claim about Macao's tourism recovery to a result table or figure. I used GitHub for the code and documentation, and GitHub Pages for the website. Peer feedback noted that my repository README was incomplete, so I added the project's findings, limitation and this reflection. The main limitation is that our conclusions describe Macao's 2017–2025 history and do not identify causes. Next, I will test the reproduction steps in a clean environment and add an individual project using different methods.
+
+
+### Use of AI
+
+AI tools (OpenAI Codex, Claude) assisted with code, charts and editing; the team verified all calculations and interpretations.
